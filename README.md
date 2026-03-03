@@ -1,4 +1,4 @@
-Password Strength Checker &Generator
+# Password Strength Checker & Generator
 
 A Chrome extension to check password strength in real-time and generate secure passwords.
 
